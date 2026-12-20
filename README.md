@@ -3,23 +3,22 @@
 Live at https://andrewsabry668-ai.github.io/
 
 A static portfolio site for Andrew Sabry: video work for clinics and hospitals in Egypt and the UAE.
-The page is plain HTML, one stylesheet, one small script and local media files. No build step, no
-frameworks, no external requests except the Instagram links and the WhatsApp link.
+The page is plain HTML, one stylesheet and local media files. No build step, no frameworks, no
+JavaScript, no external requests except the Instagram links and the WhatsApp link.
 
 ## What's inside
 
 ```
 index.html          the page
 styles.css          all styling (the same design as the hosted version)
-app.js              click-to-play: each card shows its poster until someone taps play
 favicon.svg         gold "AS" mark
 assets/videos/      11 MP4s (59 MB total)
 assets/posters/     one JPEG poster per video
 assets/fonts/       the site's fonts (GT America, Season Mix, Aime, Melange, PfKufi, PfSans)
 ```
 
-Videos are 9:16 reels. The player uses the browser's native controls, so they work on phones,
-tablets and desktop without any player library.
+Videos are 9:16 reels, each a plain `<video>` element with the browser's own controls and a poster.
+Tapping play starts the reel; there is no player library and no JavaScript to go wrong.
 
 ## Preview locally
 

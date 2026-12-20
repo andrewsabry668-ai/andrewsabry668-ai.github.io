@@ -5225,3 +5225,6 @@ button.file-compare-head {
 body:has(> #root > .artifact-card){background:transparent}body:has(> #root > .artifact-card)>#root{padding:0}#root>.artifact-card{border-radius:0;box-shadow:none;background:transparent}
 /* Reel rows align to the left edge. */
 .pf-grid { direction: ltr; }
+/* The reel is a plain native video element: poster until the viewer taps play. */
+.pf-video { position: relative; }
+.pf-video video { width: 100%; height: 100%; object-fit: contain; display: block; background: #000; }
