@@ -5225,8 +5225,12 @@ button.file-compare-head {
 body:has(> #root > .artifact-card){background:transparent}body:has(> #root > .artifact-card)>#root{padding:0}#root>.artifact-card{border-radius:0;box-shadow:none;background:transparent}
 /* Reel rows align to the left edge. */
 .pf-grid { direction: ltr; }
-/* The reel is a plain native video element: poster until the viewer taps play. */
+/* The reel is a native video element with an invisible tap layer over it, so a tap
+   anywhere on the card starts it; the layer is removed after the first tap and the
+   native controls take over. */
 .pf-grid { min-width: 0; }
+.pf-video .pf-play { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0;
+  background: transparent; cursor: pointer; z-index: 2; -webkit-tap-highlight-color: transparent; }
 .pf-video { position: relative; min-width: 0; }
 /* The video is taken out of flow so its intrinsic 720px width cannot blow out the grid tracks. */
 .pf-video video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block; background: #000; }
