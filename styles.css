@@ -5226,5 +5226,7 @@ body:has(> #root > .artifact-card){background:transparent}body:has(> #root > .ar
 /* Reel rows align to the left edge. */
 .pf-grid { direction: ltr; }
 /* The reel is a plain native video element: poster until the viewer taps play. */
-.pf-video { position: relative; }
-.pf-video video { width: 100%; height: 100%; object-fit: contain; display: block; background: #000; }
+.pf-grid { min-width: 0; }
+.pf-video { position: relative; min-width: 0; }
+/* The video is taken out of flow so its intrinsic 720px width cannot blow out the grid tracks. */
+.pf-video video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block; background: #000; }
