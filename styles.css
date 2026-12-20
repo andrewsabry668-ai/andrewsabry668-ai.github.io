@@ -5223,3 +5223,5 @@ button.file-compare-head {
 /*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/
 
 body:has(> #root > .artifact-card){background:transparent}body:has(> #root > .artifact-card)>#root{padding:0}#root>.artifact-card{border-radius:0;box-shadow:none;background:transparent}
+/* Reel rows align to the left edge. */
+.pf-grid { direction: ltr; }
