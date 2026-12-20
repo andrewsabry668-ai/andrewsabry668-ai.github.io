@@ -5234,3 +5234,10 @@ body:has(> #root > .artifact-card){background:transparent}body:has(> #root > .ar
 .pf-video { position: relative; min-width: 0; }
 /* The video is taken out of flow so its intrinsic 720px width cannot blow out the grid tracks. */
 .pf-video video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block; background: #000; }
+/* Two pages on the site: the work page and the packages page. */
+.pf-nav { display: flex; gap: 8px; justify-content: center; margin: 0 0 12px; }
+.pf-nav a { padding: 9px 18px; border-radius: 999px; border: 1px solid var(--ds-hairline);
+  color: var(--ds-ink-2); text-decoration: none; font-size: 0.85rem; letter-spacing: 0.04em; }
+.pf-nav a:hover { color: var(--ds-ink); border-color: var(--ds-ink-4); }
+.pf-nav a[aria-current] { background: var(--ds-success); border-color: var(--ds-success);
+  color: #12100c; font-weight: 700; }
