@@ -5285,3 +5285,35 @@ body:has(> #root > .artifact-card){background:transparent}body:has(> #root > .ar
 @media (max-width: 899px) {
   .pf-nav { display: none; }
 }
+
+/* ---------- Client pages and downloads (added Dec 21, 2026) ---------- */
+/* A card is the reel plus the download button under it. */
+.pf-item { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.pf-grid .pf-item > .pf-video { margin: 0; }
+.pf-dl { display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+  padding: 9px 12px; border-radius: 10px; text-decoration: none;
+  border: 1px solid rgba(242,198,20,.42); background: rgba(242,198,20,.07);
+  color: #f2c614; font-size: 13px; font-weight: 600; letter-spacing: .01em;
+  -webkit-tap-highlight-color: transparent; transition: background 180ms ease-out, border-color 180ms ease-out; }
+.pf-dl:hover, .pf-dl:focus-visible { background: rgba(242,198,20,.15); border-color: rgba(242,198,20,.7); }
+.pf-dl svg { width: 15px; height: 15px; flex: none; }
+.pf-dl-size { color: rgba(245,239,221,.5); font-weight: 500; }
+
+/* The index of clients at the top of the work page. */
+.pf-clients { display: grid; gap: 10px; margin: 20px 0 10px; }
+@media (min-width: 640px) { .pf-clients { grid-template-columns: repeat(3, 1fr); gap: 12px; } }
+.pf-client { display: block; padding: 15px 16px 14px; border-radius: 14px; text-decoration: none;
+  border: 1px solid rgba(245,239,221,.14); background: linear-gradient(180deg, #241f16 0%, #16130f 100%);
+  transition: border-color 180ms ease-out, transform 180ms ease-out; }
+.pf-client:hover, .pf-client:focus-visible { border-color: rgba(242,198,20,.55); }
+.pf-client-name { display: block; color: #f5efdd; font-size: 17px; font-weight: 600; line-height: 1.25; }
+.pf-client-meta { display: block; margin-top: 5px; color: rgba(245,239,221,.58); font-size: 12.5px; }
+.pf-client-go { display: block; margin-top: 12px; color: #f2c614; font-size: 12.5px; font-weight: 600; }
+
+/* A client page's own header: city line, name, what Andrew did. */
+.pf-hero { text-align: left; }
+.pf-hero .file-title { margin-bottom: 6px; }
+.pf-back { display: inline-flex; align-items: center; gap: 6px; margin: 4px 0 18px;
+  color: rgba(245,239,221,.6); text-decoration: none; font-size: 13px; }
+.pf-back:hover { color: #f2c614; }
+.pf-note { color: rgba(245,239,221,.55); font-size: 12.5px; line-height: 1.5; margin: 10px 0 0; }
