@@ -5321,3 +5321,5 @@ body:has(> #root > .artifact-card){background:transparent}body:has(> #root > .ar
 /* The File layout spaces direct children apart; these two blocks sit tighter. */
 #root .file-card > .pf-back { margin: -26px 0 0; }
 #root .file-card > .pf-clients { margin: 18px 0 10px; }
+/* No long-press save sheet on the showcase reels. */
+.pf-video video { -webkit-touch-callout: none; }
