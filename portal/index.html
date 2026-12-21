@@ -141,7 +141,7 @@ body { margin: 0; font-size: 14px; }
     err.textContent = '';
     var slug = MAP[await digest(user.value + ':' + pass.value)];
     if (slug) {
-      try { localStorage.setItem('portal.' + slug, '1'); } catch (e) {}
+      try { sessionStorage.setItem('portal.session', slug); } catch (e) {}
       location.href = slug + '/';
       return;
     }
