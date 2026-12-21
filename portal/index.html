@@ -9,9 +9,10 @@
 <link rel="stylesheet" href="main.css?v=1ec57d625a">
 <style>
 html, body { background: var(--portal-night, #0b0a08); color: var(--ds-ink, #f3eee4); }
-body { margin: 0; font-size: 14px; }
+body { margin: 0; font-size: 16px; }
 .portal-shell { width: 100%; }
 [hidden] { display: none !important; }
+.portal-error:empty { display: none; }
 .tabbar { direction: ltr; }
 .portal-frame { position: relative; border-radius: 14px; overflow: hidden; background: #000; }
 .portal-frame video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; background: #000; }
@@ -19,7 +20,7 @@ body { margin: 0; font-size: 14px; }
 .portal-end { margin-top: 8px; }
 .tabbar { margin-top: 8px; }
 @media (max-width: 719px) {
-  .portal-shell { padding: 32px 16px 108px; gap: 30px; }
+  .portal-shell { padding: 24px 24px 108px; }
 }
 
 /* Bottom tab bar: the site's own navigation on phones, matching the bar Andrew
@@ -141,7 +142,7 @@ body { margin: 0; font-size: 14px; }
     err.textContent = '';
     var slug = MAP[await digest(user.value + ':' + pass.value)];
     if (slug) {
-      try { localStorage.setItem('portal.' + slug, '1'); } catch (e) {}
+      try { sessionStorage.setItem('portal.session', slug); } catch (e) {}
       location.href = slug + '/';
       return;
     }
