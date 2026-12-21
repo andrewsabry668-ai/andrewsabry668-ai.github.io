@@ -5290,14 +5290,15 @@ body:has(> #root > .artifact-card){background:transparent}body:has(> #root > .ar
 /* A card is the reel plus the download button under it. */
 .pf-item { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
 .pf-grid .pf-item > .pf-video { margin: 0; }
-.pf-dl { display: inline-flex; align-items: center; justify-content: center; gap: 7px;
-  padding: 9px 12px; border-radius: 10px; text-decoration: none;
+.pf-dl { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
+  padding: 9px 8px; border-radius: 10px; text-decoration: none;
   border: 1px solid rgba(242,198,20,.42); background: rgba(242,198,20,.07);
-  color: #f2c614; font-size: 13px; font-weight: 600; letter-spacing: .01em;
+  color: #f2c614; font-size: 12.5px; font-weight: 600; letter-spacing: .01em; line-height: 1.15;
   -webkit-tap-highlight-color: transparent; transition: background 180ms ease-out, border-color 180ms ease-out; }
+.pf-dl-top { display: inline-flex; align-items: center; gap: 6px; }
 .pf-dl:hover, .pf-dl:focus-visible { background: rgba(242,198,20,.15); border-color: rgba(242,198,20,.7); }
 .pf-dl svg { width: 15px; height: 15px; flex: none; }
-.pf-dl-size { color: rgba(245,239,221,.5); font-weight: 500; }
+.pf-dl-size { color: rgba(245,239,221,.5); font-weight: 500; font-size: 11.5px; }
 
 /* The index of clients at the top of the work page. */
 .pf-clients { display: grid; gap: 10px; margin: 20px 0 10px; }
