@@ -5318,3 +5318,6 @@ body:has(> #root > .artifact-card){background:transparent}body:has(> #root > .ar
   color: rgba(245,239,221,.6); text-decoration: none; font-size: 13px; }
 .pf-back:hover { color: #f2c614; }
 .pf-note { color: rgba(245,239,221,.55); font-size: 12.5px; line-height: 1.5; margin: 10px 0 0; }
+/* The File layout spaces direct children apart; these two blocks sit tighter. */
+#root .file-card > .pf-back { margin: 0 0 16px; }
+#root .file-card > .pf-clients { margin: 18px 0 10px; }
