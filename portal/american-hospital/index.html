@@ -24,7 +24,20 @@ body { margin: 0; font-size: 16px; }
 </head>
 <body>
 <div id="root"><main class="file-card portal-shell" lang="ar" dir="rtl">
-<div class="portal-brand"><span class="portal-brand-star" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.4 14.1 9.9 22.6 12 14.1 14.1 12 22.6 9.9 14.1 1.4 12 9.9 9.9Z" fill="currentColor"></path></svg></span><p class="portal-brand-name">Andrew Sabry</p><p class="portal-brand-role">Filmmaker</p><span class="portal-rule" aria-hidden="true"></span><span class="portal-decor" aria-hidden="true"><span class="portal-decor-group"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.4 14.1 9.9 22.6 12 14.1 14.1 12 22.6 9.9 14.1 1.4 12 9.9 9.9Z" fill="currentColor"></path></svg><svg width="9" height="9" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.4 14.1 9.9 22.6 12 14.1 14.1 12 22.6 9.9 14.1 1.4 12 9.9 9.9Z" fill="currentColor"></path></svg></span><span class="portal-decor-group"><svg width="10" height="10" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.4 14.1 9.9 22.6 12 14.1 14.1 12 22.6 9.9 14.1 1.4 12 9.9 9.9Z" fill="currentColor"></path></svg><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.4 14.1 9.9 22.6 12 14.1 14.1 12 22.6 9.9 14.1 1.4 12 9.9 9.9Z" fill="currentColor"></path></svg></span></span></div><section class="portal-panel portal-panel-xmas" id="area" hidden>
+<div class="portal-brand"><span class="portal-brand-star" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.4 14.1 9.9 22.6 12 14.1 14.1 12 22.6 9.9 14.1 1.4 12 9.9 9.9Z" fill="currentColor"></path></svg></span><p class="portal-brand-name">Andrew Sabry</p><p class="portal-brand-role">Filmmaker</p><span class="portal-rule" aria-hidden="true"></span><span class="portal-decor" aria-hidden="true"><span class="portal-decor-group"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.4 14.1 9.9 22.6 12 14.1 14.1 12 22.6 9.9 14.1 1.4 12 9.9 9.9Z" fill="currentColor"></path></svg><svg width="9" height="9" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.4 14.1 9.9 22.6 12 14.1 14.1 12 22.6 9.9 14.1 1.4 12 9.9 9.9Z" fill="currentColor"></path></svg></span><span class="portal-decor-group"><svg width="10" height="10" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.4 14.1 9.9 22.6 12 14.1 14.1 12 22.6 9.9 14.1 1.4 12 9.9 9.9Z" fill="currentColor"></path></svg><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.4 14.1 9.9 22.6 12 14.1 14.1 12 22.6 9.9 14.1 1.4 12 9.9 9.9Z" fill="currentColor"></path></svg></span></span></div><section class="portal-panel portal-panel-login" id="gate">
+<h1 class="portal-title">بوابة العملاء</h1>
+<p class="portal-intro">كل عميل بيدخل بحسابه ويشوف شغله هو بس. اللي هنا مش بيظهر لحد تاني.</p>
+<div class="portal-form">
+<div class="portal-field"><label for="portal-user">اسم المستخدم</label>
+<input id="portal-user" type="text" dir="ltr" autocomplete="username" autocapitalize="none" spellcheck="false"></div>
+<div class="portal-field"><label for="portal-password">كلمة السر</label>
+<input id="portal-password" type="password" dir="ltr" autocomplete="current-password"></div>
+<p class="portal-error" id="err" role="alert"></p>
+<button type="button" class="portal-submit" id="go">دخول</button>
+</div>
+<p class="portal-small">بيانات الدخول بتيجي من أندرو على واتساب. لو مش معاك، كلّمه وهو يبعتهالك.</p>
+</section>
+<section class="portal-panel portal-panel-xmas" id="area" hidden>
 <header class="portal-area-head"><div class="portal-ornament" aria-hidden="true"><span class="portal-ornament-line"></span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.4 14.1 9.9 22.6 12 14.1 14.1 12 22.6 9.9 14.1 1.4 12 9.9 9.9Z" fill="currentColor"></path></svg><span class="portal-ornament-line"></span></div>
 <p class="portal-kicker">أهلاً بيك</p>
 <h1 class="portal-title"><bdi>American Hospital</bdi></h1>
@@ -44,35 +57,84 @@ body { margin: 0; font-size: 16px; }
   var REELS = [{"title": "ريل 01", "line": "1:30 · 7.4 MB", "size": "7.4 MB", "src": "../../assets/videos/tanta-1.mp4", "poster": "../../assets/posters/tanta-1.jpg", "dl": "../../assets/videos/tanta-1.mp4", "dlname": "andrew-sabry-tanta-1.mp4"}, {"title": "ريل 02", "line": "1:27 · 4.4 MB", "size": "4.4 MB", "src": "../../assets/videos/tanta-2.mp4", "poster": "../../assets/posters/tanta-2.jpg", "dl": "../../assets/videos/tanta-2.mp4", "dlname": "andrew-sabry-tanta-2.mp4"}, {"title": "ريل 03", "line": "2:32 · 12 MB", "size": "12 MB", "src": "../../assets/videos/tanta-3.mp4", "poster": "../../assets/posters/tanta-3.jpg", "dl": "../../assets/videos/tanta-3.mp4", "dlname": "andrew-sabry-tanta-3.mp4"}];
   var NAME = "American Hospital";
   var SANTA = "<svg viewBox=\"0 0 64 64\" width=\"84\" height=\"84\" aria-hidden=\"true\" focusable=\"false\"><path class=\"portal-santa-rope\" d=\"M47 41 C54 41 58 45 64 45\" stroke=\"#d8a94b\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M20 34 Q32 26 44 34 L46 50 Q32 56 18 50 Z\" fill=\"#a63a34\"/><rect x=\"19\" y=\"44\" width=\"26\" height=\"5\" fill=\"#14100a\"/><rect x=\"29\" y=\"44\" width=\"6\" height=\"5\" fill=\"#d8a94b\"/><path d=\"M44 36 L52 41\" stroke=\"#a63a34\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"24\" r=\"9\" fill=\"#e9c9a8\"/><path d=\"M24 25 Q32 40 40 25 Q36 31 32 31 Q28 31 24 25 Z\" fill=\"#f3eee4\"/><path d=\"M22 18 Q32 3 42 18 Z\" fill=\"#a63a34\"/><rect x=\"21\" y=\"15.5\" width=\"22\" height=\"4\" rx=\"2\" fill=\"#f3eee4\"/><circle cx=\"43.5\" cy=\"16.5\" r=\"3\" fill=\"#f3eee4\"/><rect x=\"24\" y=\"50\" width=\"5\" height=\"7\" rx=\"2\" fill=\"#a63a34\"/><rect x=\"35\" y=\"50\" width=\"5\" height=\"7\" rx=\"2\" fill=\"#a63a34\"/></svg>";
+  var HASH = "bec85f8b70f40bb39b214f0a15699873148c305dbbb0313ad20a675510cf8349";
   var SLUG = "american-hospital";
-  var KEY = 'portal.session';
+  var KEY = 'portal.american-hospital';
+  var gate = document.getElementById('gate');
   var area = document.getElementById('area');
-  var grid = document.getElementById('grid');
-  var here = null;
-  try { here = sessionStorage.getItem(KEY); } catch (e) {}
-  // No session, or a session for a different client: the gate is the only way in.
-  if (here !== SLUG) { location.replace('../'); return; }
+  var user = document.getElementById('portal-user');
+  var pass = document.getElementById('portal-password');
+  var go = document.getElementById('go');
+  var err = document.getElementById('err');
 
-  grid.innerHTML = REELS.map(function (r, i) {
-    return '<div class="portal-cell" style="animation-delay:' + (i * 90) + 'ms">' +
-      (i === 0 ? '<span class="portal-santa" aria-hidden="true">' + SANTA + '</span>' : '') +
-      '<article class="portal-reel">' +
-      '<div class="portal-frame"><video src="' + r.src + '" poster="' + r.poster +
-      '" controls playsinline webkit-playsinline preload="none" aria-label="' + r.title + '"></video></div>' +
-      '<p class="portal-kicker">' + NAME + '</p>' +
-      '<h3 class="portal-reel-title">' + r.title + '</h3>' +
-      '<p class="portal-meta">' + r.line + '</p>' +
-      '<a class="portal-download" href="' + r.dl + '" download="' + r.dlname + '">' +
-      '<span aria-hidden="true">&#8595;</span> تحميل الفيديو الأصلي</a>' +
-      (r.size ? '<p class="portal-size">الحجم الأصلي ' + r.size + '</p>' : '') +
-      '</article></div>';
-  }).join('');
-  area.hidden = false;
+  async function digest(text) {
+    var out = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text.trim().toLowerCase()));
+    return Array.prototype.map.call(new Uint8Array(out), function (b) {
+      return ('0' + b.toString(16)).slice(-2);
+    }).join('');
+  }
 
+  function draw() {
+    var grid = document.getElementById('grid');
+    if (grid.dataset.done) return;
+    grid.dataset.done = '1';
+    grid.innerHTML = REELS.map(function (r, i) {
+      return '<div class="portal-cell" style="animation-delay:' + (i * 90) + 'ms">' +
+        (i === 0 ? '<span class="portal-santa" aria-hidden="true">' + SANTA + '</span>' : '') +
+        '<article class="portal-reel">' +
+        '<div class="portal-frame"><video src="' + r.src + '" poster="' + r.poster +
+        '" controls playsinline webkit-playsinline preload="none" aria-label="' + r.title + '"></video></div>' +
+        '<p class="portal-kicker">' + NAME + '</p>' +
+        '<h3 class="portal-reel-title">' + r.title + '</h3>' +
+        '<p class="portal-meta">' + r.line + '</p>' +
+        '<a class="portal-download" href="' + r.dl + '" download="' + r.dlname + '">' +
+        '<span aria-hidden="true">&#8595;</span> تحميل الفيديو الأصلي</a>' +
+        (r.size ? '<p class="portal-size">الحجم الأصلي ' + r.size + '</p>' : '') +
+        '</article></div>';
+    }).join('');
+  }
+
+  function open() {
+    gate.hidden = true;
+    area.hidden = false;
+    draw();
+    try { localStorage.setItem(KEY, '1'); } catch (e) {}
+  }
+
+  async function submit() {
+    if (!user.value.trim() || !pass.value) {
+      err.textContent = 'اكتب اسم المستخدم وكلمة السر الأول.';
+      return;
+    }
+    go.disabled = true;
+    err.textContent = '';
+    if (await digest(user.value + ':' + pass.value) === HASH) { open(); return; }
+    err.textContent = 'اسم المستخدم أو كلمة السر مش صح. جرّب تاني، أو كلّم أندرو.';
+    go.disabled = false;
+  }
+
+  var saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  var param = new URLSearchParams(location.search).get('k');
+  if (param) {
+    digest(param).then(function (h) {
+      if (h === HASH) {
+        open();
+        if (history.replaceState) history.replaceState(null, '', location.pathname);
+      }
+    });
+  } else if (saved === '1') { open(); }
+
+  go.addEventListener('click', function () { submit(); });
+  [user, pass].forEach(function (field) {
+    field.addEventListener('keydown', function (event) {
+      if (event.key === 'Enter') { event.preventDefault(); submit(); }
+    });
+  });
   var out = document.getElementById('signout');
   if (out) out.addEventListener('click', function () {
-    try { sessionStorage.removeItem(KEY); } catch (e) {}
-    location.href = '../';
+    try { localStorage.removeItem(KEY); } catch (e) {}
+    gate.hidden = false; area.hidden = true;
   });
 })();
 </script>
